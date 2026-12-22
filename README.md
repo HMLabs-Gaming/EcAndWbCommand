@@ -8,6 +8,7 @@ Install it on your server, or on your client for singleplayer.
 ## Links
 [![Available on GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/GHOSTGHG/EcAndWbCommand)
 [![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/mod/ec-wb)
+[![Available on Curseforge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg)]([https://www.curseforge.com/minecraft/mc-mods/villiger-trade-analyzer](https://www.curseforge.com/minecraft/mc-mods/ec-wb-commands))
 
 ## Setup
 
